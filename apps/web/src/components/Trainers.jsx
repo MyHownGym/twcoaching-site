@@ -10,12 +10,6 @@ const trainers = [{
   imageUrl: '/images/gym-room.webp',
   website: 'https://www.gym-room.ch/'
 }, {
-  name: 'Fitness Campus',
-  specialty: 'Lancy',
-  imageAlt: 'Salle de musculation du Fitness Campus à Lancy, machines Technogym',
-  imageUrl: '/images/fitness-campus-salle.webp',
-  website: 'https://fitnesscampus.com/'
-}, {
   name: 'Coach Room',
   specialty: 'Genève',
   imageAlt: 'Salle Coach Room à Genève',
@@ -87,7 +81,7 @@ const Trainers = () => {
                       {trainer.website && <ExternalLink className="h-5 w-5 text-gray-400 group-hover:text-[#8FBE3C] transition-colors" />}
                     </div>
                   </div>;
-              return <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/4">
+              return <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                     <div className="p-1 h-full">
                       {trainer.website ? <a href={trainer.website} target="_blank" rel="noopener noreferrer" className="block h-full">
                           {cardInner}

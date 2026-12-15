@@ -37,7 +37,7 @@ export const translations = {
       subtitle: 'Je ne suis pas un coach comme les autres.',
       items: [
         { number: '01', title: 'Des entraînements personnels', description: "Les entraînements sont adaptés sur mesure à votre personne et vos objectifs, loins des programmes génériques proposés par l'IA." },
-        { number: '02', title: 'Les meilleures salles de Genève', description: 'Gym Room, Fitness Campus, Coach Room: des salles uniques en Suisse pour vous entraîner dans les meilleures conditions.' },
+        { number: '02', title: 'Les meilleures salles de Genève', description: 'Gym Room et Coach Room : des salles uniques en Suisse pour vous entraîner dans les meilleures conditions.' },
         { number: '03', title: 'Un diplôme universitaire suisse', description: "Diplômé universitaire suisse en Sciences du Sport de l'Université de Lausanne. Une formation reconnue nationalement." },
       ],
     },
@@ -226,7 +226,7 @@ export const translations = {
       mentions: {
         s1Title: '1. Éditeur du site',
         s1Body: 'Le présent site twcoaching.ch est édité par Titouan Williams, coach sportif indépendant, exerçant en tant qu\'activité indépendante dans le canton de Genève (Suisse).',
-        s1List: ['Activité : coaching sportif et préparation physique', 'Numéro IDE : CHE-215.381.829', "Lieux d'activité : Gym Room (Versoix), Fitness Campus (Lancy), Coach Room (Genève) et à domicile", 'Contact : via le formulaire de réservation ou la page contact du site'],
+        s1List: ['Activité : coaching sportif et préparation physique', 'Numéro IDE : CHE-215.381.829', "Lieux d'activité : Gym Room (Versoix), Coach Room (Genève) et à domicile", 'Contact : via le formulaire de réservation ou la page contact du site'],
         s2Title: '2. Hébergement',
         s2Body: "Le site est hébergé par Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis (www.cloudflare.com), via son service Cloudflare Pages. Le site est distribué depuis le réseau de serveurs de Cloudflare, dont des centres de données en Europe.",
         s3Title: '3. Propriété intellectuelle',
@@ -309,7 +309,7 @@ export const translations = {
       subtitle: 'I am not a coach like the others.',
       items: [
         { number: '01', title: 'Personal training', description: 'Workouts are tailored to you and your goals, far from the generic AI-generated programs.' },
-        { number: '02', title: 'The best gyms in Geneva', description: 'Gym Room, Fitness Campus, Coach Room: unique gyms in Switzerland to train in the best conditions.' },
+        { number: '02', title: 'The best gyms in Geneva', description: 'Gym Room and Coach Room: unique gyms in Switzerland to train in the best conditions.' },
         { number: '03', title: 'A Swiss university degree', description: 'Swiss university graduate in Sports Science from the University of Lausanne. A nationally recognized qualification.' },
       ],
     },
@@ -499,7 +499,7 @@ export const translations = {
       mentions: {
         s1Title: '1. Site publisher',
         s1Body: 'This website twcoaching.ch is published by Titouan Williams, an independent sports coach operating as a self-employed activity in the canton of Geneva (Switzerland).',
-        s1List: ['Activity: sports coaching and physical preparation', 'UID number: CHE-215.381.829', 'Locations: Gym Room (Versoix), Fitness Campus (Lancy), Coach Room (Geneva) and at home', 'Contact: via the booking form or the contact page of the site'],
+        s1List: ['Activity: sports coaching and physical preparation', 'UID number: CHE-215.381.829', 'Locations: Gym Room (Versoix), Coach Room (Geneva) and at home', 'Contact: via the booking form or the contact page of the site'],
         s2Title: '2. Hosting',
         s2Body: "The site is hosted by Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, United States (www.cloudflare.com), through its Cloudflare Pages service. The site is served from Cloudflare's server network, including data centres in Europe.",
         s3Title: '3. Intellectual property',
