@@ -139,7 +139,7 @@ export const translations = {
         packs: [
           {
             title: 'Duo coaching (pack 5 séances)',
-            description: 'Cinq séances duo à utiliser à votre rythme. Séance unique : CHF 180.–.',
+            description: 'Cinq séances duo à utiliser à votre rythme. Séance unique : CHF 159.–.',
           },
           {
             title: 'Duo coaching (pack 10 séances)',
@@ -412,7 +412,7 @@ export const translations = {
         packs: [
           {
             title: 'Duo coaching (5-session pack)',
-            description: 'Five duo sessions to use at your own pace. Single session: CHF 180.–.',
+            description: 'Five duo sessions to use at your own pace. Single session: CHF 159.–.',
           },
           {
             title: 'Duo coaching (10-session pack)',

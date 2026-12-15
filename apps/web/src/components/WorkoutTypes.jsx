@@ -48,22 +48,22 @@ const DURATION_INDEX = { 1: 0, 3: 1, 6: 2 };
 
 const chf = (n) => `CHF ${n}.–`;
 
-// Same CHF reductions for coaching (CHF 150) and duo (CHF 180).
+// Single session: CHF 129 coaching, CHF 159 duo (same CHF reductions for both).
 // Monthly discount = sessions × reference − monthly price.
 // Subscriptions sit just under the matching pack (monthly commitment):
 // solo 115 / 105 / 95 per session, duo 145 / 135 / 125, then -20/-40, -40/-80, -60/-120 for 3 / 6 months.
 const SUB_RULES = [
-  { sessions: 4, monthlyOff: [140, 160, 180] },
-  { sessions: 8, monthlyOff: [360, 400, 440] },
-  { sessions: 12, monthlyOff: [660, 720, 780] },
+  { sessions: 4, monthlyOff: [56, 76, 96] },
+  { sessions: 8, monthlyOff: [192, 232, 272] },
+  { sessions: 12, monthlyOff: [408, 468, 528] },
 ];
 const PACK_RULES = [
-  { sessions: 5, perSessionOff: 31, valid: 2 },
-  { sessions: 10, perSessionOff: 41, valid: 4 },
-  { sessions: 20, perSessionOff: 51, valid: 6 },
+  { sessions: 5, perSessionOff: 10, valid: 2 },
+  { sessions: 10, perSessionOff: 20, valid: 4 },
+  { sessions: 20, perSessionOff: 30, valid: 6 },
 ];
 
-const offerValue = (offer) => (offer === 'duo' ? 180 : 150);
+const offerValue = (offer) => (offer === 'duo' ? 159 : 129);
 
 const SubsCard = ({ category, index, copy, lang, sessionValue }) => {
   const [duration, setDuration] = useState('1');
